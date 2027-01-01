@@ -68,7 +68,7 @@
 
 </details>
  <p align="center">
-<a href="(https://rentry.co/sickhearts))">
+<a href="https://rentry.co/sickhearts">
   <img src="cooltext522002469233127.png">
 </a>
 
