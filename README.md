@@ -67,4 +67,7 @@
   </table>
 
 </details>
-
+ <p align="center">
+<a href="([https://sickhearts.straw.page](https://rentry.co/sickhearts))">
+  <img src="cooltext522002469233127.png">
+</a>
